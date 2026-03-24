@@ -1,0 +1,5 @@
+{
+  "name": "SIA Mini",
+  "description": "Sistem Informasi Akademik sederhana berbasis web untuk mengecek profil dan nilai siswa menggunakan NISN.",
+  "requestFramePermissions": []
+}
